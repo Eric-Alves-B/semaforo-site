@@ -56,9 +56,6 @@ semaforo-site/
 **Aplicação online:**
 https://semaforo-site.vercel.app/
 
-**Repositório:**
-https://github.com/Eric-Alves-B/semaforo-site
-
 ## 📚 Contexto Acadêmico
 
 Projeto desenvolvido como parte de uma iniciativa acadêmica de extensão universitária, vinculada à campanha Maio Laranja, unindo tecnologia, educação e responsabilidade social.
